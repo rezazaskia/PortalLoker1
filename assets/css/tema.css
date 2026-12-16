@@ -1,0 +1,357 @@
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(135deg, #1746a2, #5b8def);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+    color: white;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 400px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+}
+
+
+/* ============================================
+   TEMA PORTAL LOKER (SOFT ICE BLUE & ROYAL NAVY)
+   ============================================ */
+
+:root,
+[data-bs-theme="light"] {
+    --warna-utama: #2952b3;
+    --warna-gelap: #193782;
+    --bs-body-bg: #f7faff;
+    --bs-body-bg-rgb: 247, 250, 255;
+    --bs-tertiary-bg: #eaf1fb;
+    --bs-tertiary-bg-rgb: 234, 241, 251;
+    --bs-secondary-bg: #e3ecfa;
+    --bs-secondary-bg-rgb: 227, 236, 250;
+    --bs-border-color: #dde7f6;
+}
+
+/* Main Content Area & Halaman Login/Daftar */
+body.layout-fixed,
+body.bg-body-tertiary,
+body.login-page,
+.app-wrapper,
+.app-main,
+.app-content-header,
+.app-content {
+    background-color: #eaf1fb !important;
+    color: #1e293b;
+}
+
+.app-content-header h3 {
+    color: #13294b;
+    font-weight: 700;
+}
+
+.app-content-header p {
+    color: #475569 !important;
+}
+
+/* Navbar & Footer */
+.app-header,
+.app-footer {
+    background-color: #f7faff !important;
+    border-color: #dfe8f7 !important;
+}
+
+.app-header .navbar-brand,
+.app-header .nav-link {
+    color: #13294b;
+}
+
+/* Sidebar */
+.app-sidebar {
+    background: linear-gradient(
+        180deg,
+        #244ba8 0%,
+        #193782 100%
+    ) !important;
+    border-right: none !important;
+}
+
+.app-sidebar .sidebar-brand {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+.app-sidebar .brand-link,
+.app-sidebar .brand-text {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    text-decoration: none;
+}
+
+.app-sidebar .sidebar-menu .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    border-radius: 10px;
+    margin: 3px 10px;
+    padding: 10px 14px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.app-sidebar .sidebar-menu .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    color: #ffffff !important;
+}
+
+.app-sidebar .sidebar-menu .nav-link.active {
+    background: linear-gradient(90deg, #3b6fe0, #4d81ee) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(15, 35, 95, 0.25);
+}
+
+/* Stat Cards (.small-box) */
+.small-box,
+.small-box.text-bg-primary,
+.small-box.text-bg-warning,
+.small-box.text-bg-success,
+.small-box.text-bg-danger,
+.small-box.text-bg-info {
+    background-color: #f7faff !important;
+    color: #13294b !important;
+    border: 1px solid #dde7f6;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(30, 66, 159, 0.06);
+    overflow: hidden;
+}
+
+.small-box > .inner {
+    padding: 18px 82px 18px 20px;
+}
+
+.small-box h3,
+.small-box .h3 {
+    color: #0f2447 !important;
+    font-size: 1.85rem !important;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.small-box p {
+    color: #475569 !important;
+    font-size: 0.92rem;
+    margin-bottom: 0;
+}
+
+.small-box .small-box-icon {
+    position: absolute;
+    top: 20px;
+    right: 18px;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-color: #dbe8fe;
+    color: #3664d4 !important;
+    font-size: 1.45rem !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    transition: transform 0.2s ease;
+}
+
+.small-box:hover .small-box-icon {
+    transform: scale(1.06);
+}
+
+.small-box > .small-box-footer {
+    background-color: #eef4fd !important;
+    color: #2952b3 !important;
+    border-top: 1px solid #e1eaf8;
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 7px 0;
+    text-decoration: none;
+}
+
+.small-box > .small-box-footer:hover {
+    background-color: #e2ecfb !important;
+    color: #193782 !important;
+}
+
+/* Info Box */
+.info-box {
+    background-color: #f7faff !important;
+    color: #13294b !important;
+    border: 1px solid #dde7f6;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(30, 66, 159, 0.06);
+    padding: 14px 16px;
+    align-items: center;
+}
+
+.info-box .info-box-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50% !important;
+    background-color: #dbe8fe !important;
+    color: #3664d4 !important;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+.info-box .info-box-text {
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+.info-box .info-box-number {
+    color: #0f2447;
+    font-size: 1.4rem;
+}
+
+/* Card & Tabel */
+.card {
+    background-color: #f7faff !important;
+    border: 1px solid #dde7f6 !important;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(30, 66, 159, 0.05) !important;
+}
+
+.card-header {
+    background-color: #f7faff !important;
+    border-bottom: 1px solid #e5edf9 !important;
+    border-radius: 14px 14px 0 0 !important;
+    padding: 14px 20px;
+}
+
+.card-title {
+    color: #13294b;
+    font-weight: 700;
+}
+
+.card-footer {
+    background-color: #f2f6ff !important;
+    border-top: 1px solid #e5edf9 !important;
+    border-radius: 0 0 14px 14px !important;
+}
+
+.login-card-body {
+    background-color: #f7faff !important;
+    border-radius: 14px;
+}
+
+.table,
+.table > :not(caption) > * > * {
+    background-color: #f7faff !important;
+    border-color: #e4ecf8 !important;
+    color: #1e293b;
+}
+
+.table thead th,
+.table-light,
+.table-light > th,
+.table-light > td {
+    background-color: #edf3fc !important;
+    color: #13294b !important;
+    font-weight: 600;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #f2f7ff !important;
+}
+
+.table-hover > tbody > tr:hover > * {
+    background-color: #eaf1fc !important;
+}
+
+/* Form Controls */
+.form-control,
+.form-select,
+.input-group-text {
+    background-color: #f3f7ff !important;
+    border-color: #cbd9f0 !important;
+    border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #f7faff !important;
+    border-color: #2952b3 !important;
+    box-shadow: 0 0 0 0.2rem rgba(41, 82, 179, 0.15) !important;
+}
+
+/* Badges Status */
+.badge.bg-success,
+.badge.text-bg-success {
+    background-color: #dcfce7 !important;
+    color: #15803d !important;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-weight: 600;
+}
+
+.badge.bg-warning,
+.badge.text-bg-warning {
+    background-color: #fef3c7 !important;
+    color: #b45309 !important;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-weight: 600;
+}
+
+.badge.bg-danger,
+.badge.text-bg-danger {
+    background-color: #fee2e2 !important;
+    color: #b91c1c !important;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-weight: 600;
+}
+
+.badge.bg-primary,
+.badge.text-bg-primary {
+    background-color: #dbe8fe !important;
+    color: #2952b3 !important;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-weight: 600;
+}
+
+/* Tombol biru */
+.btn-primary {
+    background-color: #2952b3 !important;
+    border-color: #2952b3 !important;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background-color: #193782 !important;
+    border-color: #193782 !important;
+}
+
+/* Card outline biru */
+.card-primary.card-outline {
+    border-top: 3px solid #2952b3 !important;
+}
